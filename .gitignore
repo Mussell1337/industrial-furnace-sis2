@@ -1,0 +1,8 @@
+# MATLAB & Simulink generated cache/temp files
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.m~
+*.mat
+.SimulinkProject/
